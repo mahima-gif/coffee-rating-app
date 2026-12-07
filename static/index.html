@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee Rating</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <div class="header-text">
+        <h1 class="site-title">Coffee Rating</h1>
+        <p class="site-subtitle">Vote for your favorite brew — live counts saved on the server.</p>
+      </div>
+      <div class="total-votes-box" aria-label="Total votes cast">
+        <span class="total-votes-label">Total votes</span>
+        <span id="total-votes" class="total-votes-count">0</span>
+      </div>
+    </header>
+
+    <main>
+      <ul id="coffee-list" class="coffee-list" aria-label="Coffee leaderboard"></ul>
+    </main>
+  </div>
+
+  <!-- Live region for screen-reader announcements (vote updates & error toasts) -->
+  <div id="live-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="false"></div>
+
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
